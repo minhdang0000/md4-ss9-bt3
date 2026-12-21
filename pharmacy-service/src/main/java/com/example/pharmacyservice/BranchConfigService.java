@@ -1,4 +1,4 @@
-package com.example.configserver;
+package com.example.pharmacyservice;
 
 import lombok.Getter;
 import lombok.extern.slf4j.Slf4j;
