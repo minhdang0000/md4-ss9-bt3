@@ -8,7 +8,7 @@ management:
   endpoints:
     web:
       exposure:
-        include: refresh,health
+        include: refresh,health,circuitbreakers,circuitbreakerevents
 
 server:
   port: 8081
